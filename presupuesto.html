@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presupuesto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="sticky-nav">
+        <img src="img/logo.png" alt="Logo" width="50" height="50" style="vertical-align: middle;">
+        <h1>COYOTE BOOTS</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a class="active" href="presupuesto.html">Presupuesto</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Calcula tu presupuesto</h2>
+        <form id="formPresupuesto">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="apellidos">Apellidos:</label>
+            <input type="text" id="apellidos" name="apellidos" required>
+
+            <label for="producto">Selecciona un producto:</label>
+            <select id="producto" name="producto">
+                <option value="0">-- Selecciona --</option>
+                <option value="100">Bota básica - 100€</option>
+                <option value="150">Bota con flecos - 150€</option>
+                <option value="200">Bota premium - 200€</option>
+            </select>
+
+            <fieldset>
+                <legend>Extras</legend>
+                <label><input type="checkbox" name="extra" value="20"> Grabado personalizado (+20€)</label><br>
+                <label><input type="checkbox" name="extra" value="30"> Tachas decorativas (+30€)</label><br>
+                <label><input type="checkbox" name="extra" value="50"> Cuero especial (+50€)</label>
+            </fieldset>
+
+            <p>Total: <span id="total">0</span> €</p>
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+
+    <footer>
+        <div class="social-media">
+            <a href="https://www.facebook.com" target="_blank">
+                <img src="img/facebook.png" alt="Facebook" width="30" height="30">
+            </a>
+            <a href="https://www.twitter.com" target="_blank">
+                <img src="img/twitter.png" alt="Twitter" width="30" height="30">
+            </a>
+            <a href="https://www.instagram.com" target="_blank">
+                <img src="img/instagram.png" alt="Instagram" width="30" height="30">
+            </a>
+            <a href="https://www.pinterest.com" target="_blank">
+                <img src="img/pinterest.png" alt="Pinterest" width="60" height="30">
+            </a>
+        </div>
+        <p>&copy; 2024 COYOTE BOOTS | <a href="aviso-legal.html">Aviso Legal</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
